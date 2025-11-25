@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2025-01-01T12:55:01.124Z",
+    "request": {
+      "path": "/fapi/v1/order",
+      "params": {
+        "symbol": "BTCUSDT",
+        "side": "BUY",
+        "type": "MARKET",
+        "quantity": 0.001,
+        "reduceOnly": "false",
+        "closePosition": "false"
+      }
+    },
+    "response": {
+      "symbol": "BTCUSDT",
+      "orderId": 23498766,
+      "clientOrderId": "web_9320198273",
+      "price": "0",
+      "origQty": "0.001",
+      "executedQty": "0.001",
+      "cumQuote": "29.86000000",
+      "status": "FILLED",
+      "timeInForce": "GTC",
+      "type": "MARKET",
+      "side": "BUY",
+      "updateTime": 1704879559223
+    }
+  }
+]
